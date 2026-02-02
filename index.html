@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Trainer Pro Log</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+  <h1>TRAINER LOG</h1>
+
+  <label>SESSION DATE</label>
+  <input type="date" id="date" class="date-input" />
+
+  <label>CLIENT NAME</label>
+  <input type="text" id="client" placeholder="Client name" />
+
+  <label>WORKOUT TYPE</label>
+  <select id="workout"></select>
+
+  <label>EXERCISES</label>
+  <textarea id="exercises" placeholder="Bench Press 3x12"></textarea>
+
+  <label>TRAINER NAME</label>
+  <input type="text" id="trainer" placeholder="Trainer name" />
+
+  <button onclick="saveWorkout()">SAVE WORKOUT</button>
+  <button onclick="downloadPDF()">DOWNLOAD PDF</button>
+  <button onclick="refreshPage()" class="refresh-btn">REFRESH</button>
+
+  <h3 class="history-title">VIEW HISTORY</h3>
+  <div id="history"></div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
